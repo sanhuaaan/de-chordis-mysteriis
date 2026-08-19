@@ -1,6 +1,8 @@
-# jangle-data
+# De Chordis Mysteriis
 
-Los datos de [Jangle](https://github.com/sanhuaaan/jangle): **385.664 canciones** con sus
+*De los misterios del acorde.* El tomo de [Jangle](https://github.com/sanhuaaan/jangle), a la
+manera del *De Vermis Mysteriis* de Ludvig Prinn y con la misma deuda que su fuente,
+[Chordonomicon](https://huggingface.co/datasets/ailsntua/Chordonomicon): **385.664 canciones** con sus
 progresiones de acordes separadas por partes, más los dos índices que hacen falta para buscarlas.
 Son ficheros estáticos servidos por GitHub Pages: no hay servidor, ni API, ni nada que se caiga.
 
