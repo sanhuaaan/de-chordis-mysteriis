@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fuente": "ailsntua/Chordonomicon (CC BY-NC 4.0)",
+  "titulos": "GildasLeDrogoff/spotify-huge-track-analysis-dataset (CC BY-NC 4.0)",
+  "canciones": 385664,
+  "porShard": 250,
+  "topeShard": 6000,
+  "ngramas": [
+    4,
+    3
+  ],
+  "topeFirma": 40,
+  "porArtista": 2
+}
